@@ -37,7 +37,9 @@ Videos/movie.mp4
 ## ▶️ How to Run
 ```bash
 python3 file_organizer.py
+```
 When asked, enter a folder path:
+```
 ~/Downloads
 ```
 ---
