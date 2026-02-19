@@ -14,16 +14,17 @@ A simple Python automation script that organizes files in any folder (like Downl
 ---
 
 ## 📂 Example
-```
 **Before**
+```
 Downloads/
 photo.jpg
 report.pdf
 song.mp3
 data.csv
 movie.mp4
-
+```
 **After**
+```
 Downloads/
 Images/photo.jpg
 Documents/report.pdf
